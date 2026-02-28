@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite_Swaglab" parallel="methods" thread-count="3">
+  <test  name="Test">
+    <classes>
+    <class name="test.Swag_Lab.Website_launch.java"></class>
+      <class name="test.Swag_Lab.Login_all_user.java"/>
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite_Swaglab -->

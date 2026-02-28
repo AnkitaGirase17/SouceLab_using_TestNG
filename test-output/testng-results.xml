@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-27T16:06:54 IST" name="Default suite" finished-at="2026-02-27T16:07:18 IST" duration-ms="24347">
+    <groups>
+    </groups>
+    <test started-at="2026-02-27T16:06:54 IST" name="Default test" finished-at="2026-02-27T16:07:18 IST" duration-ms="24347">
+      <class name="test.Swag_Lab.Login_all_user">
+        <test-method is-config="true" signature="launch()[pri:0, instance:test.Swag_Lab.Login_all_user@3e694b3f]" started-at="2026-02-27T16:06:54 IST" name="launch" finished-at="2026-02-27T16:06:56 IST" duration-ms="2874" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="login_error_user()[pri:0, instance:test.Swag_Lab.Login_all_user@3e694b3f]" started-at="2026-02-27T16:06:56 IST" name="login_error_user" finished-at="2026-02-27T16:06:57 IST" duration-ms="542" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_error_user -->
+        <test-method is-config="true" signature="launch()[pri:0, instance:test.Swag_Lab.Login_all_user@3e694b3f]" started-at="2026-02-27T16:06:57 IST" name="launch" finished-at="2026-02-27T16:06:59 IST" duration-ms="2076" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="login_locked_out_user()[pri:0, instance:test.Swag_Lab.Login_all_user@3e694b3f]" started-at="2026-02-27T16:06:59 IST" name="login_locked_out_user" finished-at="2026-02-27T16:07:00 IST" duration-ms="563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_locked_out_user -->
+        <test-method is-config="true" signature="launch()[pri:0, instance:test.Swag_Lab.Login_all_user@3e694b3f]" started-at="2026-02-27T16:07:00 IST" name="launch" finished-at="2026-02-27T16:07:01 IST" duration-ms="1675" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="login_performance_glitch_user()[pri:0, instance:test.Swag_Lab.Login_all_user@3e694b3f]" started-at="2026-02-27T16:07:01 IST" name="login_performance_glitch_user" finished-at="2026-02-27T16:07:07 IST" duration-ms="5709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_performance_glitch_user -->
+        <test-method is-config="true" signature="launch()[pri:0, instance:test.Swag_Lab.Login_all_user@3e694b3f]" started-at="2026-02-27T16:07:07 IST" name="launch" finished-at="2026-02-27T16:07:09 IST" duration-ms="2063" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="login_problem_user()[pri:0, instance:test.Swag_Lab.Login_all_user@3e694b3f]" started-at="2026-02-27T16:07:09 IST" name="login_problem_user" finished-at="2026-02-27T16:07:10 IST" duration-ms="614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_problem_user -->
+        <test-method is-config="true" signature="launch()[pri:0, instance:test.Swag_Lab.Login_all_user@3e694b3f]" started-at="2026-02-27T16:07:10 IST" name="launch" finished-at="2026-02-27T16:07:12 IST" duration-ms="2129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="login_standard_user()[pri:0, instance:test.Swag_Lab.Login_all_user@3e694b3f]" started-at="2026-02-27T16:07:12 IST" name="login_standard_user" finished-at="2026-02-27T16:07:13 IST" duration-ms="764" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_standard_user -->
+        <test-method is-config="true" signature="launch()[pri:0, instance:test.Swag_Lab.Login_all_user@3e694b3f]" started-at="2026-02-27T16:07:13 IST" name="launch" finished-at="2026-02-27T16:07:17 IST" duration-ms="4675" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="login_visual_user()[pri:0, instance:test.Swag_Lab.Login_all_user@3e694b3f]" started-at="2026-02-27T16:07:17 IST" name="login_visual_user" finished-at="2026-02-27T16:07:18 IST" duration-ms="593" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_visual_user -->
+      </class> <!-- test.Swag_Lab.Login_all_user -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
